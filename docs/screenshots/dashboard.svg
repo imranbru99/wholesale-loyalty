@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#e2efee"/>
+<rect x="28" y="24" width="1384" height="72" rx="20" fill="#ffffff"/>
+<circle cx="60" cy="60" r="14" fill="#0f766e"/>
+<text x="86" y="66" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">Pioneerdock  ·  Wholesale Loyalty</text>
+<text x="1380" y="66" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="end">Taipei</text>
+<rect x="28" y="116" width="430" height="250" rx="24" fill="#0f766e"/>
+<text x="52" y="160" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Stock value</text>
+<text x="52" y="214" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="40" font-weight="700" text-anchor="start">NT$30,804</text>
+<text x="52" y="260" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="500" text-anchor="start">TWD</text>
+<text x="52" y="320" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">VAT 5%</text>
+<rect x="474" y="116" width="450" height="250" rx="24" fill="#ffffff"/>
+<text x="498" y="156" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="650" text-anchor="start">This week</text>
+<rect x="498.0" y="215.2173913043478" width="43.25" height="114.78260869565217" rx="6" fill="#63a6a1"/>
+<rect x="549.25" y="259.695652173913" width="43.25" height="70.30434782608697" rx="6" fill="#63a6a1"/>
+<rect x="600.5" y="206.6086956521739" width="43.25" height="123.3913043478261" rx="6" fill="#63a6a1"/>
+<rect x="651.75" y="251.08695652173913" width="43.25" height="78.91304347826087" rx="6" fill="#63a6a1"/>
+<rect x="703.0" y="198.0" width="43.25" height="132.0" rx="6" fill="#63a6a1"/>
+<rect x="754.25" y="242.47826086956522" width="43.25" height="87.52173913043478" rx="6" fill="#63a6a1"/>
+<rect x="805.5" y="286.95652173913044" width="43.25" height="43.04347826086956" rx="6" fill="#63a6a1"/>
+<rect x="856.75" y="233.8695652173913" width="43.25" height="96.1304347826087" rx="6" fill="#0f766e"/>
+<rect x="940" y="116" width="472" height="250" rx="24" fill="#ffffff"/>
+<text x="964" y="156" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Open orders</text>
+<text x="964" y="210" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="48" font-weight="700" text-anchor="start">38</text>
+<text x="964" y="260" fill="#0f766e" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Allocated</text>
+<text x="964" y="300" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">7 on shift in Taipei</text>
+<rect x="28" y="386" width="700" height="486" rx="24" fill="#ffffff"/>
+<text x="52" y="422" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Member code</text>
+<rect x="52" y="450" width="652" height="44" rx="10" fill="#ffffff"/>
+<circle cx="74" cy="472" r="8" fill="#0f766e"/>
+<text x="94" y="470" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Hana Pham</text>
+<text x="94" y="486" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Allocated · Taipei</text>
+<text x="686" y="477" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">NT$1,220</text>
+<rect x="52" y="502" width="652" height="44" rx="10" fill="#f5f7fb"/>
+<circle cx="74" cy="524" r="8" fill="#bcd9d6"/>
+<text x="94" y="522" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Kenji Tan</text>
+<text x="94" y="538" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Short · Taipei</text>
+<text x="686" y="529" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">NT$1,244</text>
+<rect x="52" y="554" width="652" height="44" rx="10" fill="#ffffff"/>
+<circle cx="74" cy="576" r="8" fill="#bcd9d6"/>
+<text x="94" y="574" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Mei Pham</text>
+<text x="94" y="590" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Shipped · Taipei</text>
+<text x="686" y="581" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">NT$1,268</text>
+<rect x="52" y="606" width="652" height="44" rx="10" fill="#f5f7fb"/>
+<circle cx="74" cy="628" r="8" fill="#bcd9d6"/>
+<text x="94" y="626" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Sora Tan</text>
+<text x="94" y="642" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Held · Taipei</text>
+<text x="686" y="633" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">NT$1,292</text>
+<rect x="744" y="386" width="668" height="230" rx="24" fill="#ffffff"/>
+<text x="768" y="424" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Books on this desk</text>
+<rect x="1040" y="456" width="238" height="8" rx="4" fill="#0f766e"/>
+<text x="768" y="468" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Member code</text>
+<rect x="1040" y="478" width="168" height="8" rx="4" fill="#bcd9d6"/>
+<text x="768" y="490" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Account</text>
+<rect x="1040" y="500" width="98" height="8" rx="4" fill="#bcd9d6"/>
+<text x="768" y="512" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Reference</text>
+<rect x="1040" y="522" width="252" height="8" rx="4" fill="#bcd9d6"/>
+<text x="768" y="534" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Phone</text>
+<rect x="1040" y="544" width="182" height="8" rx="4" fill="#bcd9d6"/>
+<text x="768" y="556" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Tax number</text>
+<rect x="1040" y="566" width="112" height="8" rx="4" fill="#bcd9d6"/>
+<text x="768" y="578" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Owner</text>
+<rect x="744" y="632" width="668" height="240" rx="24" fill="#0b3c3f"/>
+<text x="768" y="676" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Reference</text>
+<text x="768" y="720" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Linh Pham</text>
+<text x="1360" y="720" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">NT$1,242</text>
+<text x="768" y="752" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Jiwoo Tan</text>
+<text x="1360" y="752" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">NT$1,266</text>
+<text x="768" y="784" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">An Pham</text>
+<text x="1360" y="784" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">NT$1,290</text>
+<text x="768" y="816" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Riku Tan</text>
+<text x="1360" y="816" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">NT$1,314</text>
+</svg>
